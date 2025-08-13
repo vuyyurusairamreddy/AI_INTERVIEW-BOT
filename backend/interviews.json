@@ -1,0 +1,1934 @@
+{
+  "2bc196b8-436b-4262-8a5a-96e532425092": {
+    "id": "2bc196b8-436b-4262-8a5a-96e532425092",
+    "role_title": "Frontend Developer",
+    "role_description": "We are looking for an experienced Frontend Developer to join our team. This role requires strong technical skills and excellent communication abilities.",
+    "candidate_name": "John Smith",
+    "candidate_email": "john.smith@email.com",
+    "candidate_mobile": "+1-555-0123",
+    "created_at": "2025-08-12T15:05:31.704768",
+    "status": "evaluated",
+    "introduction": "Welcome to your Frontend Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience with React and modern JavaScript frameworks.",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 2,
+        "question": "How do you ensure cross-browser compatibility in your applications?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging UI/UX problem you solved recently.",
+        "type": "behavioral",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "How do you handle state management in large React applications?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "What motivates you to work in frontend development?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_2bc196b8-436b-4262-8a5a-96e532425092_1.webm",
+        "transcription": "[Demo Mode] Simulated response to: Tell me about your experience with React and modern JavaScript frameworks.",
+        "timestamp": "2025-08-13T14:05:31.705465"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_2bc196b8-436b-4262-8a5a-96e532425092_2.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you ensure cross-browser compatibility in your applications?",
+        "timestamp": "2025-08-13T14:05:31.705465"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_2bc196b8-436b-4262-8a5a-96e532425092_3.webm",
+        "transcription": "[Demo Mode] Simulated response to: Describe a challenging UI/UX problem you solved recently.",
+        "timestamp": "2025-08-13T14:05:31.705465"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_2bc196b8-436b-4262-8a5a-96e532425092_4.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you handle state management in large React applications?",
+        "timestamp": "2025-08-13T14:05:31.705465"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_2bc196b8-436b-4262-8a5a-96e532425092_5.webm",
+        "transcription": "[Demo Mode] Simulated response to: What motivates you to work in frontend development?",
+        "timestamp": "2025-08-13T14:05:31.705465"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] Simulated response to: Tell me about your experience with React and modern JavaScript frameworks.",
+      "[Demo Mode] Simulated response to: How do you ensure cross-browser compatibility in your applications?",
+      "[Demo Mode] Simulated response to: Describe a challenging UI/UX problem you solved recently.",
+      "[Demo Mode] Simulated response to: How do you handle state management in large React applications?",
+      "[Demo Mode] Simulated response to: What motivates you to work in frontend development?"
+    ],
+    "evaluation": {
+      "overall_score": 4,
+      "recommendation": "hire",
+      "strengths": [
+        "Solid technical foundation",
+        "Clear communication",
+        "Good analytical thinking"
+      ],
+      "weaknesses": [
+        "Minor gaps in advanced concepts",
+        "Could improve presentation skills"
+      ],
+      "skill_ratings": {
+        "technical_skills": 4,
+        "communication": 4,
+        "problem_solving": 4,
+        "experience_relevance": 3,
+        "cultural_fit": 5
+      },
+      "detailed_feedback": "The candidate demonstrated strong competency in the Frontend Developer position. Their responses showed excellent understanding of key concepts and strong communication skills. Highly recommended for the position.",
+      "key_concerns": [],
+      "summary": "Strong candidate for Frontend Developer position with excellent technical skills."
+    },
+    "current_question_index": 5
+  },
+  "ea58cf95-31ff-46bb-a4f7-9da03486c8e5": {
+    "id": "ea58cf95-31ff-46bb-a4f7-9da03486c8e5",
+    "role_title": "Backend Developer",
+    "role_description": "We are looking for an experienced Backend Developer to join our team. This role requires strong technical skills and excellent communication abilities.",
+    "candidate_name": "Sarah Johnson",
+    "candidate_email": "sarah.johnson@email.com",
+    "candidate_mobile": "+1-555-0124",
+    "created_at": "2025-08-11T15:05:31.708972",
+    "status": "evaluated",
+    "introduction": "Welcome to your Backend Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Explain your experience with API design and RESTful services.",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 2,
+        "question": "How do you handle database optimization and scalability?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 3,
+        "question": "Describe a time you had to debug a production issue.",
+        "type": "behavioral",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What's your approach to writing maintainable code?",
+        "type": "behavioral",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you ensure security in your backend applications?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_ea58cf95-31ff-46bb-a4f7-9da03486c8e5_1.webm",
+        "transcription": "[Demo Mode] Simulated response to: Explain your experience with API design and RESTful services.",
+        "timestamp": "2025-08-13T13:05:31.708972"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_ea58cf95-31ff-46bb-a4f7-9da03486c8e5_2.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you handle database optimization and scalability?",
+        "timestamp": "2025-08-13T13:05:31.708972"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_ea58cf95-31ff-46bb-a4f7-9da03486c8e5_3.webm",
+        "transcription": "[Demo Mode] Simulated response to: Describe a time you had to debug a production issue.",
+        "timestamp": "2025-08-13T13:05:31.708972"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_ea58cf95-31ff-46bb-a4f7-9da03486c8e5_4.webm",
+        "transcription": "[Demo Mode] Simulated response to: What's your approach to writing maintainable code?",
+        "timestamp": "2025-08-13T13:05:31.708972"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_ea58cf95-31ff-46bb-a4f7-9da03486c8e5_5.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you ensure security in your backend applications?",
+        "timestamp": "2025-08-13T13:05:31.708972"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] Simulated response to: Explain your experience with API design and RESTful services.",
+      "[Demo Mode] Simulated response to: How do you handle database optimization and scalability?",
+      "[Demo Mode] Simulated response to: Describe a time you had to debug a production issue.",
+      "[Demo Mode] Simulated response to: What's your approach to writing maintainable code?",
+      "[Demo Mode] Simulated response to: How do you ensure security in your backend applications?"
+    ],
+    "evaluation": {
+      "overall_score": 5,
+      "recommendation": "strong_hire",
+      "strengths": [
+        "Exceptional technical expertise",
+        "Outstanding communication skills",
+        "Innovative problem-solving approach"
+      ],
+      "weaknesses": [
+        "Could benefit from more leadership experience"
+      ],
+      "skill_ratings": {
+        "technical_skills": 5,
+        "communication": 4,
+        "problem_solving": 5,
+        "experience_relevance": 4,
+        "cultural_fit": 5
+      },
+      "detailed_feedback": "The candidate demonstrated strong competency in the Backend Developer position. Their responses showed excellent understanding of key concepts and strong communication skills. Highly recommended for the position.",
+      "key_concerns": [],
+      "summary": "Strong candidate for Backend Developer position with excellent technical skills."
+    },
+    "current_question_index": 5
+  },
+  "42463780-4921-425c-aaf9-065a220087aa": {
+    "id": "42463780-4921-425c-aaf9-065a220087aa",
+    "role_title": "Data Scientist",
+    "role_description": "We are looking for an experienced Data Scientist to join our team. This role requires strong technical skills and excellent communication abilities.",
+    "candidate_name": "Mike Chen",
+    "candidate_email": "mike.chen@email.com",
+    "candidate_mobile": "+1-555-0125",
+    "created_at": "2025-08-10T15:05:31.708972",
+    "status": "evaluated",
+    "introduction": "Welcome to your Data Scientist interview! I'm an AI interview assistant and I'll be guiding you through this process today.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience with machine learning algorithms.",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 2,
+        "question": "How do you approach data cleaning and preprocessing?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 3,
+        "question": "Describe a data science project that had business impact.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 4,
+        "question": "How do you communicate complex findings to non-technical stakeholders?",
+        "type": "behavioral",
+        "focus_area": "communication"
+      },
+      {
+        "id": 5,
+        "question": "What tools and libraries do you prefer for data analysis?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_42463780-4921-425c-aaf9-065a220087aa_1.webm",
+        "transcription": "[Demo Mode] Simulated response to: Tell me about your experience with machine learning algorithms.",
+        "timestamp": "2025-08-13T12:05:31.708972"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_42463780-4921-425c-aaf9-065a220087aa_2.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you approach data cleaning and preprocessing?",
+        "timestamp": "2025-08-13T12:05:31.708972"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_42463780-4921-425c-aaf9-065a220087aa_3.webm",
+        "transcription": "[Demo Mode] Simulated response to: Describe a data science project that had business impact.",
+        "timestamp": "2025-08-13T12:05:31.708972"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_42463780-4921-425c-aaf9-065a220087aa_4.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you communicate complex findings to non-technical stakeholders?",
+        "timestamp": "2025-08-13T12:05:31.708972"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_42463780-4921-425c-aaf9-065a220087aa_5.webm",
+        "transcription": "[Demo Mode] Simulated response to: What tools and libraries do you prefer for data analysis?",
+        "timestamp": "2025-08-13T12:05:31.708972"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] Simulated response to: Tell me about your experience with machine learning algorithms.",
+      "[Demo Mode] Simulated response to: How do you approach data cleaning and preprocessing?",
+      "[Demo Mode] Simulated response to: Describe a data science project that had business impact.",
+      "[Demo Mode] Simulated response to: How do you communicate complex findings to non-technical stakeholders?",
+      "[Demo Mode] Simulated response to: What tools and libraries do you prefer for data analysis?"
+    ],
+    "evaluation": {
+      "overall_score": 3,
+      "recommendation": "maybe",
+      "strengths": [
+        "Basic technical competency",
+        "Adequate communication",
+        "Standard problem-solving"
+      ],
+      "weaknesses": [
+        "Needs more hands-on experience",
+        "Communication could be clearer"
+      ],
+      "skill_ratings": {
+        "technical_skills": 3,
+        "communication": 3,
+        "problem_solving": 3,
+        "experience_relevance": 2,
+        "cultural_fit": 3
+      },
+      "detailed_feedback": "The candidate demonstrated adequate competency in the Data Scientist position. Their responses showed good understanding of key concepts and acceptable communication skills. Suitable candidate with room for growth.",
+      "key_concerns": [
+        "Needs more experience"
+      ],
+      "summary": "Adequate candidate for Data Scientist position with good technical skills."
+    },
+    "current_question_index": 5
+  },
+  "27d2fbca-8b67-43d7-a78d-1a53ba538783": {
+    "id": "27d2fbca-8b67-43d7-a78d-1a53ba538783",
+    "role_title": "Product Manager",
+    "role_description": "We are looking for an experienced Product Manager to join our team. This role requires strong technical skills and excellent communication abilities.",
+    "candidate_name": "Emily Davis",
+    "candidate_email": "emily.davis@email.com",
+    "candidate_mobile": "+1-555-0126",
+    "created_at": "2025-08-09T15:05:31.708972",
+    "status": "evaluated",
+    "introduction": "Welcome to your Product Manager interview! I'm an AI interview assistant and I'll be guiding you through this process today.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "How do you prioritize features in a product roadmap?",
+        "type": "behavioral",
+        "focus_area": "strategic_thinking"
+      },
+      {
+        "id": 2,
+        "question": "Tell me about a product launch you managed from start to finish.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 3,
+        "question": "How do you gather and validate customer requirements?",
+        "type": "behavioral",
+        "focus_area": "customer_focus"
+      },
+      {
+        "id": 4,
+        "question": "Describe how you would handle conflicting stakeholder priorities.",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 5,
+        "question": "What metrics do you use to measure product success?",
+        "type": "technical",
+        "focus_area": "analytical_skills"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_27d2fbca-8b67-43d7-a78d-1a53ba538783_1.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you prioritize features in a product roadmap?",
+        "timestamp": "2025-08-13T11:05:31.708972"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_27d2fbca-8b67-43d7-a78d-1a53ba538783_2.webm",
+        "transcription": "[Demo Mode] Simulated response to: Tell me about a product launch you managed from start to finish.",
+        "timestamp": "2025-08-13T11:05:31.708972"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_27d2fbca-8b67-43d7-a78d-1a53ba538783_3.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you gather and validate customer requirements?",
+        "timestamp": "2025-08-13T11:05:31.708972"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_27d2fbca-8b67-43d7-a78d-1a53ba538783_4.webm",
+        "transcription": "[Demo Mode] Simulated response to: Describe how you would handle conflicting stakeholder priorities.",
+        "timestamp": "2025-08-13T11:05:31.708972"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_27d2fbca-8b67-43d7-a78d-1a53ba538783_5.webm",
+        "transcription": "[Demo Mode] Simulated response to: What metrics do you use to measure product success?",
+        "timestamp": "2025-08-13T11:05:31.708972"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] Simulated response to: How do you prioritize features in a product roadmap?",
+      "[Demo Mode] Simulated response to: Tell me about a product launch you managed from start to finish.",
+      "[Demo Mode] Simulated response to: How do you gather and validate customer requirements?",
+      "[Demo Mode] Simulated response to: Describe how you would handle conflicting stakeholder priorities.",
+      "[Demo Mode] Simulated response to: What metrics do you use to measure product success?"
+    ],
+    "evaluation": {
+      "overall_score": 4,
+      "recommendation": "hire",
+      "strengths": [
+        "Solid technical foundation",
+        "Clear communication",
+        "Good analytical thinking"
+      ],
+      "weaknesses": [
+        "Minor gaps in advanced concepts",
+        "Could improve presentation skills"
+      ],
+      "skill_ratings": {
+        "technical_skills": 4,
+        "communication": 3,
+        "problem_solving": 4,
+        "experience_relevance": 3,
+        "cultural_fit": 4
+      },
+      "detailed_feedback": "The candidate demonstrated strong competency in the Product Manager position. Their responses showed excellent understanding of key concepts and strong communication skills. Highly recommended for the position.",
+      "key_concerns": [],
+      "summary": "Strong candidate for Product Manager position with excellent technical skills."
+    },
+    "current_question_index": 5
+  },
+  "b31ecfb9-7123-49d0-a215-e9acfbe97a48": {
+    "id": "b31ecfb9-7123-49d0-a215-e9acfbe97a48",
+    "role_title": "Frontend Developer",
+    "role_description": "We are looking for an experienced Frontend Developer to join our team. This role requires strong technical skills and excellent communication abilities.",
+    "candidate_name": "Alex Rodriguez",
+    "candidate_email": "alex.rodriguez@email.com",
+    "candidate_mobile": "+1-555-0127",
+    "created_at": "2025-08-08T15:05:31.708972",
+    "status": "evaluated",
+    "introduction": "Welcome to your Frontend Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience with React and modern JavaScript frameworks.",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 2,
+        "question": "How do you ensure cross-browser compatibility in your applications?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging UI/UX problem you solved recently.",
+        "type": "behavioral",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "How do you handle state management in large React applications?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "What motivates you to work in frontend development?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_b31ecfb9-7123-49d0-a215-e9acfbe97a48_1.webm",
+        "transcription": "[Demo Mode] Simulated response to: Tell me about your experience with React and modern JavaScript frameworks.",
+        "timestamp": "2025-08-13T10:05:31.708972"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_b31ecfb9-7123-49d0-a215-e9acfbe97a48_2.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you ensure cross-browser compatibility in your applications?",
+        "timestamp": "2025-08-13T10:05:31.708972"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_b31ecfb9-7123-49d0-a215-e9acfbe97a48_3.webm",
+        "transcription": "[Demo Mode] Simulated response to: Describe a challenging UI/UX problem you solved recently.",
+        "timestamp": "2025-08-13T10:05:31.708972"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_b31ecfb9-7123-49d0-a215-e9acfbe97a48_4.webm",
+        "transcription": "[Demo Mode] Simulated response to: How do you handle state management in large React applications?",
+        "timestamp": "2025-08-13T10:05:31.708972"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_b31ecfb9-7123-49d0-a215-e9acfbe97a48_5.webm",
+        "transcription": "[Demo Mode] Simulated response to: What motivates you to work in frontend development?",
+        "timestamp": "2025-08-13T10:05:31.708972"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] Simulated response to: Tell me about your experience with React and modern JavaScript frameworks.",
+      "[Demo Mode] Simulated response to: How do you ensure cross-browser compatibility in your applications?",
+      "[Demo Mode] Simulated response to: Describe a challenging UI/UX problem you solved recently.",
+      "[Demo Mode] Simulated response to: How do you handle state management in large React applications?",
+      "[Demo Mode] Simulated response to: What motivates you to work in frontend development?"
+    ],
+    "evaluation": {
+      "overall_score": 2,
+      "recommendation": "no_hire",
+      "strengths": [
+        "Limited technical experience",
+        "Needs improvement in communication",
+        "Basic problem-solving skills"
+      ],
+      "weaknesses": [
+        "Significant technical gaps",
+        "Communication needs major improvement"
+      ],
+      "skill_ratings": {
+        "technical_skills": 2,
+        "communication": 2,
+        "problem_solving": 2,
+        "experience_relevance": 1,
+        "cultural_fit": 3
+      },
+      "detailed_feedback": "The candidate demonstrated limited competency in the Frontend Developer position. Their responses showed basic understanding of key concepts and weak communication skills. May need additional training or experience.",
+      "key_concerns": [
+        "Technical skills gap",
+        "Limited relevant experience"
+      ],
+      "summary": "Weak candidate for Frontend Developer position with limited technical skills."
+    },
+    "current_question_index": 5
+  },
+  "8ac4cad6-0a90-4333-b63f-2ab4d0e937fa": {
+    "id": "8ac4cad6-0a90-4333-b63f-2ab4d0e937fa",
+    "role_title": "Test Developer",
+    "role_description": "Test role description",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T15:21:10.948409",
+    "status": "ready",
+    "introduction": "Welcome to your Test Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Test Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Test Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "795feefb-addf-4ddb-905a-3b0cec2986f6": {
+    "id": "795feefb-addf-4ddb-905a-3b0cec2986f6",
+    "role_title": "Test Developer",
+    "role_description": "This is a test role for debugging purposes.",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T15:21:30.359723",
+    "status": "ready",
+    "introduction": "Welcome to your Test Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Test Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Test Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "f6fc22cb-faa0-445a-b1ea-2ce3350f8b01": {
+    "id": "f6fc22cb-faa0-445a-b1ea-2ce3350f8b01",
+    "role_title": "Verification Test Role",
+    "role_description": "This is a test role to verify the system is working correctly.",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T15:22:03.193983",
+    "status": "ready",
+    "introduction": "Welcome to your Verification Test Role interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Verification Test Role position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Verification Test Role position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "5037dbec-4406-41f3-bb67-e37f66e98a3b": {
+    "id": "5037dbec-4406-41f3-bb67-e37f66e98a3b",
+    "role_title": "Data Scientist",
+    "role_description": "Looking for a Data Scientist to join our analytics team. You will work with large datasets, build predictive models, and provide actionable insights to drive business decisions. Required skills include Python/R, SQL, machine learning libraries (scikit-learn, pandas, numpy), and experience with data visualization tools. Knowledge of statistical analysis and A/B testing is essential.",
+    "candidate_name": "sai",
+    "candidate_email": "sai@gmail.com",
+    "candidate_mobile": "123654789",
+    "created_at": "2025-08-13T15:29:50.594659",
+    "status": "evaluated",
+    "introduction": "Welcome to your Data Scientist interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Data Scientist position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Data Scientist position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_5037dbec-4406-41f3-bb67-e37f66e98a3b_1.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:30:51.587059"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_5037dbec-4406-41f3-bb67-e37f66e98a3b_2.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:32:38.124854"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_5037dbec-4406-41f3-bb67-e37f66e98a3b_3.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:33:12.939206"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_5037dbec-4406-41f3-bb67-e37f66e98a3b_4.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:33:36.499181"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_5037dbec-4406-41f3-bb67-e37f66e98a3b_5.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:33:51.527976"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI."
+    ],
+    "evaluation": {
+      "overall_score": 4,
+      "recommendation": "hire",
+      "strengths": [
+        "Successfully completed the interview process",
+        "Demonstrated good communication skills",
+        "Showed enthusiasm for the role",
+        "Provided thoughtful responses"
+      ],
+      "weaknesses": [
+        "[Demo Mode] Detailed evaluation requires OpenAI API key",
+        "Unable to analyze speech patterns and content"
+      ],
+      "skill_ratings": {
+        "technical_skills": 4,
+        "communication": 4,
+        "problem_solving": 4,
+        "experience_relevance": 4,
+        "cultural_fit": 4
+      },
+      "detailed_feedback": "This is a demo evaluation. The candidate successfully completed the video interview process, demonstrating the ability to use the interview platform effectively. In the full version with an OpenAI API key, this evaluation would include detailed analysis of the candidate's responses, communication style, technical knowledge, and fit for the role based on AI analysis of their video responses.",
+      "key_concerns": [],
+      "summary": "Candidate completed Data Scientist interview demo successfully. Full AI evaluation available with API key."
+    },
+    "current_question_index": 4
+  },
+  "ba348a85-1438-4e86-bb23-92c06d5e5b53": {
+    "id": "ba348a85-1438-4e86-bb23-92c06d5e5b53",
+    "role_title": "data scientist",
+    "role_description": "A Data Scientist collects, processes, and analyzes large datasets to uncover patterns, trends, and insights that drive business decisions. They apply statistical methods, machine learning, and data visualization to solve complex problems. The role involves cleaning and preparing data, building predictive models, and communicating findings to stakeholders. Data Scientists work closely with cross-functional teams, using tools like Python, R, SQL, and visualization platforms, ensuring data-driven strategies that improve efficiency, products, and services across industries.",
+    "candidate_name": "ram",
+    "candidate_email": "ram@1213",
+    "candidate_mobile": "789456123",
+    "created_at": "2025-08-13T15:36:34.078886",
+    "status": "evaluated",
+    "introduction": "Welcome to your data scientist interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this data scientist position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this data scientist position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_ba348a85-1438-4e86-bb23-92c06d5e5b53_1.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:38:16.139943"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_ba348a85-1438-4e86-bb23-92c06d5e5b53_2.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:38:28.865897"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_ba348a85-1438-4e86-bb23-92c06d5e5b53_3.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:38:49.256580"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_ba348a85-1438-4e86-bb23-92c06d5e5b53_4.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:40:35.910920"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_ba348a85-1438-4e86-bb23-92c06d5e5b53_5.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T15:40:47.204813"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI."
+    ],
+    "evaluation": {
+      "overall_score": 4,
+      "recommendation": "hire",
+      "strengths": [
+        "Successfully completed the interview process",
+        "Demonstrated good communication skills",
+        "Showed enthusiasm for the role",
+        "Provided thoughtful responses"
+      ],
+      "weaknesses": [
+        "[Demo Mode] Detailed evaluation requires OpenAI API key",
+        "Unable to analyze speech patterns and content"
+      ],
+      "skill_ratings": {
+        "technical_skills": 4,
+        "communication": 4,
+        "problem_solving": 4,
+        "experience_relevance": 4,
+        "cultural_fit": 4
+      },
+      "detailed_feedback": "This is a demo evaluation. The candidate successfully completed the video interview process, demonstrating the ability to use the interview platform effectively. In the full version with an OpenAI API key, this evaluation would include detailed analysis of the candidate's responses, communication style, technical knowledge, and fit for the role based on AI analysis of their video responses.",
+      "key_concerns": [],
+      "summary": "Candidate completed data scientist interview demo successfully. Full AI evaluation available with API key."
+    },
+    "current_question_index": 4
+  },
+  "5ce54f6c-4da3-48bc-8a32-64dcdb782290": {
+    "id": "5ce54f6c-4da3-48bc-8a32-64dcdb782290",
+    "role_title": "Verification Test Role",
+    "role_description": "This is a test role to verify the system is working correctly.",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T16:04:52.658117",
+    "status": "ready",
+    "introduction": "Welcome to your Verification Test Role interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Verification Test Role position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Verification Test Role position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "24a1c869-7f84-4468-9b8e-e3e69f0ec688": {
+    "id": "24a1c869-7f84-4468-9b8e-e3e69f0ec688",
+    "role_title": "Test Role",
+    "role_description": "Testing mobile number functionality",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T16:05:06.108736",
+    "status": "ready",
+    "introduction": "Welcome to your Test Role interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Test Role position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Test Role position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "09e12f71-07e7-453b-be5c-61edb1c9d7fd": {
+    "id": "09e12f71-07e7-453b-be5c-61edb1c9d7fd",
+    "role_title": "Test Role",
+    "role_description": "Testing mobile number functionality",
+    "candidate_name": "Jane Smith",
+    "candidate_email": "jane@example.com",
+    "candidate_mobile": "+1234567890",
+    "created_at": "2025-08-13T16:05:22.658563",
+    "status": "in_progress",
+    "introduction": "Welcome to your Test Role interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Test Role position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Test Role position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "f305cdc1-d1f7-40e6-916a-df5e9989f4ff": {
+    "id": "f305cdc1-d1f7-40e6-916a-df5e9989f4ff",
+    "role_title": "Senior Python Developer",
+    "role_description": "We are looking for a senior Python developer with 5+ years of experience to join our team.",
+    "candidate_name": "Alex Johnson",
+    "candidate_email": "alex.johnson@example.com",
+    "candidate_mobile": "+1-555-0123",
+    "created_at": "2025-08-13T16:06:05.497129",
+    "status": "in_progress",
+    "introduction": "Welcome to your Senior Python Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Senior Python Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Senior Python Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "5edc7148-71f0-45f1-833a-d2585c54344d": {
+    "id": "5edc7148-71f0-45f1-833a-d2585c54344d",
+    "role_title": "Verification Test Role",
+    "role_description": "This is a test role to verify the system is working correctly.",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T16:24:31.903882",
+    "status": "ready",
+    "introduction": "Welcome to your Verification Test Role interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Verification Test Role position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Verification Test Role position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991": {
+    "id": "c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991",
+    "role_title": "Data Scientist",
+    "role_description": "Looking for a Data Scientist to join our analytics team. You will work with large datasets, build predictive models, and provide actionable insights to drive business decisions. Required skills include Python/R, SQL, machine learning libraries (scikit-learn, pandas, numpy), and experience with data visualization tools. Knowledge of statistical analysis and A/B testing is essential.",
+    "candidate_name": "hello",
+    "candidate_email": "hello@gmail",
+    "candidate_mobile": "123654789",
+    "created_at": "2025-08-13T16:25:56.523674",
+    "status": "evaluated",
+    "introduction": "Welcome to your Data Scientist interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Data Scientist position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Data Scientist position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991_1.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T16:27:35.700998"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991_2.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T16:28:07.527981"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991_3.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T16:28:26.779350"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991_4.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T16:28:34.162698"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_c193b1d1-cbe0-43a8-b7f5-3f4b1c03c991_5.webm",
+        "transcription": "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+        "timestamp": "2025-08-13T16:28:43.962689"
+      }
+    ],
+    "transcriptions": [
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI.",
+      "[Demo Mode] This is a simulated transcription. In the full version with an OpenAI API key, your actual speech would be transcribed here using AI."
+    ],
+    "evaluation": {
+      "overall_score": 4,
+      "recommendation": "hire",
+      "strengths": [
+        "Successfully completed the interview process",
+        "Demonstrated good communication skills",
+        "Showed enthusiasm for the role",
+        "Provided thoughtful responses"
+      ],
+      "weaknesses": [
+        "[Demo Mode] Detailed evaluation requires OpenAI API key",
+        "Unable to analyze speech patterns and content"
+      ],
+      "skill_ratings": {
+        "technical_skills": 4,
+        "communication": 4,
+        "problem_solving": 4,
+        "experience_relevance": 4,
+        "cultural_fit": 4
+      },
+      "detailed_feedback": "This is a demo evaluation. The candidate successfully completed the video interview process, demonstrating the ability to use the interview platform effectively. In the full version with an OpenAI API key, this evaluation would include detailed analysis of the candidate's responses, communication style, technical knowledge, and fit for the role based on AI analysis of their video responses.",
+      "key_concerns": [],
+      "summary": "Candidate completed Data Scientist interview demo successfully. Full AI evaluation available with API key."
+    },
+    "current_question_index": 4
+  },
+  "5d3177b0-d538-48dc-80d8-7c5c0f565a95": {
+    "id": "5d3177b0-d538-48dc-80d8-7c5c0f565a95",
+    "role_title": "Test Developer",
+    "role_description": "This is a test role for debugging purposes.",
+    "candidate_name": "",
+    "candidate_email": "",
+    "candidate_mobile": "",
+    "created_at": "2025-08-13T17:03:31.491811",
+    "status": "ready",
+    "introduction": "Welcome to your Test Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Test Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Test Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "c22625bd-53c2-4141-b3ae-eb5d4ea235ea": {
+    "id": "c22625bd-53c2-4141-b3ae-eb5d4ea235ea",
+    "role_title": "Senior Python Developer",
+    "role_description": "We are looking for a senior Python developer with 5+ years of experience to join our team.",
+    "candidate_name": "Alex Johnson",
+    "candidate_email": "alex.johnson@example.com",
+    "candidate_mobile": "+1-555-0123",
+    "created_at": "2025-08-13T17:03:45.124841",
+    "status": "in_progress",
+    "introduction": "Welcome to your Senior Python Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Senior Python Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Senior Python Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "238c351f-6f6e-4c1a-9669-a67190b6b28d": {
+    "id": "238c351f-6f6e-4c1a-9669-a67190b6b28d",
+    "role_title": "Senior Python Developer",
+    "role_description": "We are looking for a senior Python developer with 5+ years of experience to join our team.",
+    "candidate_name": "Alex Johnson",
+    "candidate_email": "alex.johnson@example.com",
+    "candidate_mobile": "+1-555-0123",
+    "created_at": "2025-08-13T17:13:16.263279",
+    "status": "in_progress",
+    "introduction": "Welcome to your Senior Python Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Senior Python Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Senior Python Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [],
+    "transcriptions": [],
+    "evaluation": null,
+    "current_question_index": 0
+  },
+  "ea70a723-143a-4c9a-bbad-42cac62fabb0": {
+    "id": "ea70a723-143a-4c9a-bbad-42cac62fabb0",
+    "role_title": "Full Stack Developer",
+    "role_description": "\n    We are seeking a talented Full Stack Developer to join our growing team. \n    The ideal candidate will have experience with React, Node.js, and database technologies. \n    You'll be responsible for developing scalable web applications, collaborating with \n    cross-functional teams, and maintaining high code quality standards.\n    ",
+    "candidate_name": "Alice Smith",
+    "candidate_email": "alice@example.com",
+    "candidate_mobile": "+1-555-0001",
+    "created_at": "2025-08-13T17:14:17.798997",
+    "status": "evaluated",
+    "introduction": "Welcome to your Full Stack Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Full Stack Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Full Stack Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_ea70a723-143a-4c9a-bbad-42cac62fabb0_1.webm",
+        "transcription": "I started my career 2 years ago as a junior developer and have been steadily growing my skills. I've worked on several challenging projects including an e-commerce platform and a real-time chat application.",
+        "timestamp": "2025-08-13T17:14:23.921992"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_ea70a723-143a-4c9a-bbad-42cac62fabb0_2.webm",
+        "transcription": "This role represents exactly the kind of challenge I'm looking for. I'm excited about the possibility of contributing to your team's success while continuing to develop my technical and professional skills.",
+        "timestamp": "2025-08-13T17:14:27.999428"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_ea70a723-143a-4c9a-bbad-42cac62fabb0_3.webm",
+        "transcription": "Recently, I had to debug a complex memory leak in our application. I used profiling tools to identify the issue, collaborated with senior developers to understand the root cause, and implemented a solution that not only fixed the leak but also improved overall application stability.",
+        "timestamp": "2025-08-13T17:14:32.087570"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_ea70a723-143a-4c9a-bbad-42cac62fabb0_4.webm",
+        "transcription": "I'm proficient in JavaScript, Python, and React. I have experience with cloud platforms like AWS, and I'm comfortable working with both SQL and NoSQL databases. I also have knowledge of containerization with Docker and basic DevOps practices.",
+        "timestamp": "2025-08-13T17:14:36.199846"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_ea70a723-143a-4c9a-bbad-42cac62fabb0_5.webm",
+        "transcription": "I handle tight deadlines by staying organized and maintaining clear communication with stakeholders. I use time-boxing techniques to stay focused, and I always build in small buffers for unexpected issues. Regular breaks also help me maintain clarity and avoid burnout.",
+        "timestamp": "2025-08-13T17:14:40.283380"
+      }
+    ],
+    "transcriptions": [
+      "I started my career 2 years ago as a junior developer and have been steadily growing my skills. I've worked on several challenging projects including an e-commerce platform and a real-time chat application.",
+      "This role represents exactly the kind of challenge I'm looking for. I'm excited about the possibility of contributing to your team's success while continuing to develop my technical and professional skills.",
+      "Recently, I had to debug a complex memory leak in our application. I used profiling tools to identify the issue, collaborated with senior developers to understand the root cause, and implemented a solution that not only fixed the leak but also improved overall application stability.",
+      "I'm proficient in JavaScript, Python, and React. I have experience with cloud platforms like AWS, and I'm comfortable working with both SQL and NoSQL databases. I also have knowledge of containerization with Docker and basic DevOps practices.",
+      "I handle tight deadlines by staying organized and maintaining clear communication with stakeholders. I use time-boxing techniques to stay focused, and I always build in small buffers for unexpected issues. Regular breaks also help me maintain clarity and avoid burnout."
+    ],
+    "evaluation": {
+      "overall_score": 3,
+      "recommendation": "hire",
+      "strengths": [
+        "Demonstrates problem-solving capabilities and logical thinking",
+        "Good communication skills and professional demeanor",
+        "Solid technical foundation with room for growth"
+      ],
+      "weaknesses": [
+        "Could benefit from more hands-on experience with advanced technologies",
+        "Might benefit from more experience in agile development methodologies",
+        "Could strengthen knowledge in specific technical areas relevant to role"
+      ],
+      "skill_ratings": {
+        "technical_skills": 3,
+        "communication": 3,
+        "problem_solving": 4,
+        "experience_relevance": 3,
+        "cultural_fit": 2
+      },
+      "detailed_feedback": "The candidate shows solid potential for the Full Stack Developer role. They demonstrated good technical fundamentals and relevant experience, though some areas could benefit from further development. Their communication was clear and professional, and they showed genuine interest in the position. While they may need some initial guidance in certain technical areas, their willingness to learn and positive attitude suggest they would grow well within the role. Overall, they present a good balance of skills and cultural fit.",
+      "key_concerns": [
+        "May need time to ramp up on specific company technologies",
+        "Initial learning curve expected in some advanced areas"
+      ],
+      "summary": "Solid candidate for Full Stack Developer with good potential for growth and contribution."
+    },
+    "current_question_index": 4
+  },
+  "dcd97f4e-c130-4e0d-af05-4f119c80787f": {
+    "id": "dcd97f4e-c130-4e0d-af05-4f119c80787f",
+    "role_title": "Full Stack Developer",
+    "role_description": "\n    We are seeking a talented Full Stack Developer to join our growing team. \n    The ideal candidate will have experience with React, Node.js, and database technologies. \n    You'll be responsible for developing scalable web applications, collaborating with \n    cross-functional teams, and maintaining high code quality standards.\n    ",
+    "candidate_name": "Bob Johnson",
+    "candidate_email": "bob@example.com",
+    "candidate_mobile": "+1-555-0002",
+    "created_at": "2025-08-13T17:14:44.383272",
+    "status": "evaluated",
+    "introduction": "Welcome to your Full Stack Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Full Stack Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Full Stack Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_dcd97f4e-c130-4e0d-af05-4f119c80787f_1.webm",
+        "transcription": "I started my career 2 years ago as a junior developer and have been steadily growing my skills. I've worked on several challenging projects including an e-commerce platform and a real-time chat application.",
+        "timestamp": "2025-08-13T17:14:50.505323"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_dcd97f4e-c130-4e0d-af05-4f119c80787f_2.webm",
+        "transcription": "What excites me most about this role is the opportunity to work with cutting-edge technology and contribute to meaningful projects. I'm particularly interested in your company's commitment to innovation and the collaborative team environment.",
+        "timestamp": "2025-08-13T17:14:54.570061"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_dcd97f4e-c130-4e0d-af05-4f119c80787f_3.webm",
+        "transcription": "One challenging project I worked on involved optimizing a slow-performing database query that was affecting user experience. I approached it systematically - first identifying the bottleneck, then researching different optimization techniques, and finally implementing an indexing strategy that improved performance by 80%.",
+        "timestamp": "2025-08-13T17:14:58.667204"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_dcd97f4e-c130-4e0d-af05-4f119c80787f_4.webm",
+        "transcription": "I specialize in Python and Django for backend development, with React for frontend work. I have experience with machine learning libraries like TensorFlow and scikit-learn, and I'm comfortable working with both relational and graph databases.",
+        "timestamp": "2025-08-13T17:15:02.752959"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_dcd97f4e-c130-4e0d-af05-4f119c80787f_5.webm",
+        "transcription": "I handle tight deadlines by staying organized and maintaining clear communication with stakeholders. I use time-boxing techniques to stay focused, and I always build in small buffers for unexpected issues. Regular breaks also help me maintain clarity and avoid burnout.",
+        "timestamp": "2025-08-13T17:15:06.841776"
+      }
+    ],
+    "transcriptions": [
+      "I started my career 2 years ago as a junior developer and have been steadily growing my skills. I've worked on several challenging projects including an e-commerce platform and a real-time chat application.",
+      "What excites me most about this role is the opportunity to work with cutting-edge technology and contribute to meaningful projects. I'm particularly interested in your company's commitment to innovation and the collaborative team environment.",
+      "One challenging project I worked on involved optimizing a slow-performing database query that was affecting user experience. I approached it systematically - first identifying the bottleneck, then researching different optimization techniques, and finally implementing an indexing strategy that improved performance by 80%.",
+      "I specialize in Python and Django for backend development, with React for frontend work. I have experience with machine learning libraries like TensorFlow and scikit-learn, and I'm comfortable working with both relational and graph databases.",
+      "I handle tight deadlines by staying organized and maintaining clear communication with stakeholders. I use time-boxing techniques to stay focused, and I always build in small buffers for unexpected issues. Regular breaks also help me maintain clarity and avoid burnout."
+    ],
+    "evaluation": {
+      "overall_score": 2,
+      "recommendation": "no_hire",
+      "strengths": [
+        "Willing to learn and accept feedback",
+        "Shows up prepared for the interview",
+        "Demonstrates basic understanding of the field"
+      ],
+      "weaknesses": [
+        "Would require extensive training and mentorship",
+        "Lacks sufficient relevant experience for the role level",
+        "Significant gaps in required technical knowledge",
+        "Needs substantial improvement in communication and presentation skills"
+      ],
+      "skill_ratings": {
+        "technical_skills": 1,
+        "communication": 2,
+        "problem_solving": 2,
+        "experience_relevance": 1,
+        "cultural_fit": 3
+      },
+      "detailed_feedback": "The candidate shows interest in the Full Stack Developer position but currently lacks the technical depth and experience required for success in this role. Their responses indicated significant knowledge gaps in key areas, and they would need extensive training to meet role expectations. While their enthusiasm is appreciated, the level of support required may not align with current team capacity and project timelines.",
+      "key_concerns": [
+        "Substantial skill gaps in core technical areas",
+        "May not meet performance expectations within reasonable timeframe",
+        "Extensive training investment required with uncertain ROI"
+      ],
+      "summary": "Candidate lacks sufficient qualifications for Full Stack Developer at this time."
+    },
+    "current_question_index": 4
+  },
+  "f282291a-b622-4cdd-a1ef-f3d5b30b7107": {
+    "id": "f282291a-b622-4cdd-a1ef-f3d5b30b7107",
+    "role_title": "Full Stack Developer",
+    "role_description": "\n    We are seeking a talented Full Stack Developer to join our growing team. \n    The ideal candidate will have experience with React, Node.js, and database technologies. \n    You'll be responsible for developing scalable web applications, collaborating with \n    cross-functional teams, and maintaining high code quality standards.\n    ",
+    "candidate_name": "Carol Davis",
+    "candidate_email": "carol@example.com",
+    "candidate_mobile": "+1-555-0003",
+    "created_at": "2025-08-13T17:15:10.950518",
+    "status": "evaluated",
+    "introduction": "Welcome to your Full Stack Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Full Stack Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Full Stack Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_f282291a-b622-4cdd-a1ef-f3d5b30b7107_1.webm",
+        "transcription": "My background includes 5 years in software development, with a focus on full-stack applications. I've worked on projects ranging from small startups to enterprise-level solutions, which has given me exposure to different architectures and best practices.",
+        "timestamp": "2025-08-13T17:15:17.118197"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_f282291a-b622-4cdd-a1ef-f3d5b30b7107_2.webm",
+        "transcription": "This role represents exactly the kind of challenge I'm looking for. I'm excited about the possibility of contributing to your team's success while continuing to develop my technical and professional skills.",
+        "timestamp": "2025-08-13T17:15:21.184804"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_f282291a-b622-4cdd-a1ef-f3d5b30b7107_3.webm",
+        "transcription": "One challenging project I worked on involved optimizing a slow-performing database query that was affecting user experience. I approached it systematically - first identifying the bottleneck, then researching different optimization techniques, and finally implementing an indexing strategy that improved performance by 80%.",
+        "timestamp": "2025-08-13T17:15:25.274726"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_f282291a-b622-4cdd-a1ef-f3d5b30b7107_4.webm",
+        "transcription": "I'm proficient in JavaScript, Python, and React. I have experience with cloud platforms like AWS, and I'm comfortable working with both SQL and NoSQL databases. I also have knowledge of containerization with Docker and basic DevOps practices.",
+        "timestamp": "2025-08-13T17:15:29.353570"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_f282291a-b622-4cdd-a1ef-f3d5b30b7107_5.webm",
+        "transcription": "When working under pressure, I focus on prioritizing tasks and breaking complex problems into smaller, manageable pieces. I communicate regularly with my team about progress and potential roadblocks, and I'm not afraid to ask for help when needed.",
+        "timestamp": "2025-08-13T17:15:33.418847"
+      }
+    ],
+    "transcriptions": [
+      "My background includes 5 years in software development, with a focus on full-stack applications. I've worked on projects ranging from small startups to enterprise-level solutions, which has given me exposure to different architectures and best practices.",
+      "This role represents exactly the kind of challenge I'm looking for. I'm excited about the possibility of contributing to your team's success while continuing to develop my technical and professional skills.",
+      "One challenging project I worked on involved optimizing a slow-performing database query that was affecting user experience. I approached it systematically - first identifying the bottleneck, then researching different optimization techniques, and finally implementing an indexing strategy that improved performance by 80%.",
+      "I'm proficient in JavaScript, Python, and React. I have experience with cloud platforms like AWS, and I'm comfortable working with both SQL and NoSQL databases. I also have knowledge of containerization with Docker and basic DevOps practices.",
+      "When working under pressure, I focus on prioritizing tasks and breaking complex problems into smaller, manageable pieces. I communicate regularly with my team about progress and potential roadblocks, and I'm not afraid to ask for help when needed."
+    ],
+    "evaluation": {
+      "overall_score": 1,
+      "recommendation": "no_hire",
+      "strengths": [
+        "Shows up prepared for the interview",
+        "Demonstrates basic understanding of the field",
+        "Willing to learn and accept feedback"
+      ],
+      "weaknesses": [
+        "Needs substantial improvement in communication and presentation skills",
+        "Significant gaps in required technical knowledge",
+        "Lacks sufficient relevant experience for the role level",
+        "Would require extensive training and mentorship"
+      ],
+      "skill_ratings": {
+        "technical_skills": 1,
+        "communication": 1,
+        "problem_solving": 1,
+        "experience_relevance": 2,
+        "cultural_fit": 2
+      },
+      "detailed_feedback": "The candidate shows interest in the Full Stack Developer position but currently lacks the technical depth and experience required for success in this role. Their responses indicated significant knowledge gaps in key areas, and they would need extensive training to meet role expectations. While their enthusiasm is appreciated, the level of support required may not align with current team capacity and project timelines.",
+      "key_concerns": [
+        "Substantial skill gaps in core technical areas",
+        "May not meet performance expectations within reasonable timeframe",
+        "Extensive training investment required with uncertain ROI"
+      ],
+      "summary": "Candidate lacks sufficient qualifications for Full Stack Developer at this time."
+    },
+    "current_question_index": 4
+  },
+  "56299737-646d-409c-9da6-b948727aee7e": {
+    "id": "56299737-646d-409c-9da6-b948727aee7e",
+    "role_title": "Full Stack Developer",
+    "role_description": "\n    We are seeking a talented Full Stack Developer to join our growing team. \n    The ideal candidate will have experience with React, Node.js, and database technologies. \n    You'll be responsible for developing scalable web applications, collaborating with \n    cross-functional teams, and maintaining high code quality standards.\n    ",
+    "candidate_name": "David Wilson",
+    "candidate_email": "david@example.com",
+    "candidate_mobile": "+1-555-0004",
+    "created_at": "2025-08-13T17:15:37.485184",
+    "status": "evaluated",
+    "introduction": "Welcome to your Full Stack Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Full Stack Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Full Stack Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_56299737-646d-409c-9da6-b948727aee7e_1.webm",
+        "transcription": "I started my career 2 years ago as a junior developer and have been steadily growing my skills. I've worked on several challenging projects including an e-commerce platform and a real-time chat application.",
+        "timestamp": "2025-08-13T17:15:43.641960"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_56299737-646d-409c-9da6-b948727aee7e_2.webm",
+        "transcription": "This role represents exactly the kind of challenge I'm looking for. I'm excited about the possibility of contributing to your team's success while continuing to develop my technical and professional skills.",
+        "timestamp": "2025-08-13T17:15:47.719692"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_56299737-646d-409c-9da6-b948727aee7e_3.webm",
+        "transcription": "One challenging project I worked on involved optimizing a slow-performing database query that was affecting user experience. I approached it systematically - first identifying the bottleneck, then researching different optimization techniques, and finally implementing an indexing strategy that improved performance by 80%.",
+        "timestamp": "2025-08-13T17:15:51.786365"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_56299737-646d-409c-9da6-b948727aee7e_4.webm",
+        "transcription": "I specialize in Python and Django for backend development, with React for frontend work. I have experience with machine learning libraries like TensorFlow and scikit-learn, and I'm comfortable working with both relational and graph databases.",
+        "timestamp": "2025-08-13T17:15:55.885967"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_56299737-646d-409c-9da6-b948727aee7e_5.webm",
+        "transcription": "Under pressure, I rely on my experience and established processes. I make sure to document my approach, keep stakeholders informed of progress, and focus on delivering the most critical features first. I've found that staying calm and methodical is key to success.",
+        "timestamp": "2025-08-13T17:15:59.986560"
+      }
+    ],
+    "transcriptions": [
+      "I started my career 2 years ago as a junior developer and have been steadily growing my skills. I've worked on several challenging projects including an e-commerce platform and a real-time chat application.",
+      "This role represents exactly the kind of challenge I'm looking for. I'm excited about the possibility of contributing to your team's success while continuing to develop my technical and professional skills.",
+      "One challenging project I worked on involved optimizing a slow-performing database query that was affecting user experience. I approached it systematically - first identifying the bottleneck, then researching different optimization techniques, and finally implementing an indexing strategy that improved performance by 80%.",
+      "I specialize in Python and Django for backend development, with React for frontend work. I have experience with machine learning libraries like TensorFlow and scikit-learn, and I'm comfortable working with both relational and graph databases.",
+      "Under pressure, I rely on my experience and established processes. I make sure to document my approach, keep stakeholders informed of progress, and focus on delivering the most critical features first. I've found that staying calm and methodical is key to success."
+    ],
+    "evaluation": {
+      "overall_score": 3,
+      "recommendation": "maybe",
+      "strengths": [
+        "Friendly personality and positive attitude",
+        "Demonstrates basic understanding of role requirements",
+        "Basic technical skills relevant to the position",
+        "Shows willingness to learn and grow in the role",
+        "Adequate communication and presentation abilities"
+      ],
+      "weaknesses": [
+        "Needs to strengthen problem-solving approach and methodology",
+        "Could improve confidence in articulating technical concepts",
+        "Would benefit from more practical experience with real-world projects",
+        "Needs to develop stronger technical depth in key areas"
+      ],
+      "skill_ratings": {
+        "technical_skills": 2,
+        "communication": 4,
+        "problem_solving": 4,
+        "experience_relevance": 2,
+        "cultural_fit": 3
+      },
+      "detailed_feedback": "The candidate meets basic requirements for the Full Stack Developer position but shows limited depth in key areas. While they demonstrate fundamental understanding of relevant technologies and concepts, their responses lacked the detail and specificity expected for this role level. They would likely require significant onboarding and mentorship to reach full productivity. However, their attitude toward learning is positive, which could facilitate growth with proper support.",
+      "key_concerns": [
+        "Significant onboarding time will be required",
+        "May struggle with complex technical challenges initially",
+        "Will need close mentorship for first few months"
+      ],
+      "summary": "Average candidate for Full Stack Developer who meets basic requirements but would need significant development."
+    },
+    "current_question_index": 4
+  },
+  "5deede5c-7962-4eff-8af9-a8b11d98f038": {
+    "id": "5deede5c-7962-4eff-8af9-a8b11d98f038",
+    "role_title": "Full Stack Developer",
+    "role_description": "\n    We are seeking a talented Full Stack Developer to join our growing team. \n    The ideal candidate will have experience with React, Node.js, and database technologies. \n    You'll be responsible for developing scalable web applications, collaborating with \n    cross-functional teams, and maintaining high code quality standards.\n    ",
+    "candidate_name": "Eva Brown",
+    "candidate_email": "eva@example.com",
+    "candidate_mobile": "+1-555-0005",
+    "created_at": "2025-08-13T17:16:04.069838",
+    "status": "evaluated",
+    "introduction": "Welcome to your Full Stack Developer interview! I'm an AI interview assistant and I'll be guiding you through this process today.\n\nI'll be asking you 5 thoughtful questions about your experience and qualifications for this role. Each question will be displayed one at a time, and you can record your video response using your camera and microphone.\n\nTake your time to think about each answer - there's no rush. This is your opportunity to showcase your skills and experience. When you're ready, we can begin!\n\n[Note: This is running in demo mode - AI features are limited without an OpenAI API key]",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tell me about your experience relevant to this Full Stack Developer position.",
+        "type": "behavioral",
+        "focus_area": "experience"
+      },
+      {
+        "id": 2,
+        "question": "What interests you most about this role and our company?",
+        "type": "behavioral",
+        "focus_area": "motivation"
+      },
+      {
+        "id": 3,
+        "question": "Describe a challenging project you've worked on. How did you overcome obstacles?",
+        "type": "situational",
+        "focus_area": "problem_solving"
+      },
+      {
+        "id": 4,
+        "question": "What technical skills do you have that make you suitable for this Full Stack Developer position?",
+        "type": "technical",
+        "focus_area": "technical_skills"
+      },
+      {
+        "id": 5,
+        "question": "How do you handle working under pressure or tight deadlines?",
+        "type": "behavioral",
+        "focus_area": "stress_management"
+      }
+    ],
+    "responses": [
+      {
+        "question_id": 1,
+        "video_filename": "response_5deede5c-7962-4eff-8af9-a8b11d98f038_1.webm",
+        "transcription": "My background includes 5 years in software development, with a focus on full-stack applications. I've worked on projects ranging from small startups to enterprise-level solutions, which has given me exposure to different architectures and best practices.",
+        "timestamp": "2025-08-13T17:16:10.206141"
+      },
+      {
+        "question_id": 2,
+        "video_filename": "response_5deede5c-7962-4eff-8af9-a8b11d98f038_2.webm",
+        "transcription": "I'm drawn to this position because it aligns perfectly with my career goals and interests. The chance to work on scalable solutions and learn from experienced team members is very appealing to me.",
+        "timestamp": "2025-08-13T17:16:14.286758"
+      },
+      {
+        "question_id": 3,
+        "video_filename": "response_5deede5c-7962-4eff-8af9-a8b11d98f038_3.webm",
+        "transcription": "I faced a difficult situation when our deployment pipeline broke right before a major release. I quickly organized the team, identified the root cause in our CI/CD configuration, and implemented a temporary workaround while developing a permanent fix. We managed to deploy on schedule.",
+        "timestamp": "2025-08-13T17:16:18.386966"
+      },
+      {
+        "question_id": 4,
+        "video_filename": "response_5deede5c-7962-4eff-8af9-a8b11d98f038_4.webm",
+        "transcription": "I specialize in Python and Django for backend development, with React for frontend work. I have experience with machine learning libraries like TensorFlow and scikit-learn, and I'm comfortable working with both relational and graph databases.",
+        "timestamp": "2025-08-13T17:16:22.486580"
+      },
+      {
+        "question_id": 5,
+        "video_filename": "response_5deede5c-7962-4eff-8af9-a8b11d98f038_5.webm",
+        "transcription": "Under pressure, I rely on my experience and established processes. I make sure to document my approach, keep stakeholders informed of progress, and focus on delivering the most critical features first. I've found that staying calm and methodical is key to success.",
+        "timestamp": "2025-08-13T17:16:26.587678"
+      }
+    ],
+    "transcriptions": [
+      "My background includes 5 years in software development, with a focus on full-stack applications. I've worked on projects ranging from small startups to enterprise-level solutions, which has given me exposure to different architectures and best practices.",
+      "I'm drawn to this position because it aligns perfectly with my career goals and interests. The chance to work on scalable solutions and learn from experienced team members is very appealing to me.",
+      "I faced a difficult situation when our deployment pipeline broke right before a major release. I quickly organized the team, identified the root cause in our CI/CD configuration, and implemented a temporary workaround while developing a permanent fix. We managed to deploy on schedule.",
+      "I specialize in Python and Django for backend development, with React for frontend work. I have experience with machine learning libraries like TensorFlow and scikit-learn, and I'm comfortable working with both relational and graph databases.",
+      "Under pressure, I rely on my experience and established processes. I make sure to document my approach, keep stakeholders informed of progress, and focus on delivering the most critical features first. I've found that staying calm and methodical is key to success."
+    ],
+    "evaluation": {
+      "overall_score": 4,
+      "recommendation": "hire",
+      "strengths": [
+        "Collaborative mindset and team-oriented approach",
+        "Good communication skills and professional demeanor",
+        "Proactive attitude toward learning and development",
+        "Good understanding of current industry trends",
+        "Shows genuine interest in the role and company mission"
+      ],
+      "weaknesses": [
+        "Would benefit from exposure to larger-scale project management",
+        "Could strengthen knowledge in specific technical areas relevant to role",
+        "Might benefit from more experience in agile development methodologies"
+      ],
+      "skill_ratings": {
+        "technical_skills": 5,
+        "communication": 5,
+        "problem_solving": 3,
+        "experience_relevance": 5,
+        "cultural_fit": 3
+      },
+      "detailed_feedback": "The candidate shows solid potential for the Full Stack Developer role. They demonstrated good technical fundamentals and relevant experience, though some areas could benefit from further development. Their communication was clear and professional, and they showed genuine interest in the position. While they may need some initial guidance in certain technical areas, their willingness to learn and positive attitude suggest they would grow well within the role. Overall, they present a good balance of skills and cultural fit.",
+      "key_concerns": [
+        "May need time to ramp up on specific company technologies",
+        "Initial learning curve expected in some advanced areas"
+      ],
+      "summary": "Solid candidate for Full Stack Developer with good potential for growth and contribution."
+    },
+    "current_question_index": 4
+  }
+}
